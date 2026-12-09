@@ -1,0 +1,6 @@
+[submodule "components/anki-morphs"]
+	path = components/anki-morphs
+	url = git@github.com:naens/anki-morphs.git
+[submodule "components/lang-analyze"]
+	path = components/lang-analyze
+	url = git@github.com:naens/lang-analyze.git
