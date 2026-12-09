@@ -11,8 +11,8 @@ Deliver small usable increments. The first independently useful deliverable is l
 - [x] Choose the name Glosset.
 - [x] Create the umbrella and component repositories; retain AnkiMorphs fork history.
 - [x] Establish a VSCode workspace and umbrella AGENTS.md.
-- [ ] Review and commit ARCHITECTURE.md, ROADMAP.md and README.md.
-- [ ] Verify submodule URLs and public, reproducible commit pointers.
+- [x] Review and commit ARCHITECTURE.md, ROADMAP.md and README.md.
+- [x] Verify submodule URLs and public, reproducible commit pointers.
 - [ ] Check component licenses and establish component-specific development instructions.
 - [ ] Document clean development checkout and test environment setup.
 

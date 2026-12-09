@@ -1,0 +1,22 @@
+{
+    "folders": [
+        {
+            "name": "Glosset",
+            "path": "."
+        },
+        {
+            "name": "AnkiMorphs",
+            "path": "components/anki-morphs"
+        },
+        {
+            "name": "lang-analyze",
+            "path": "components/lang-analyze"
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "**/__pycache__": true
+        },
+        "python.testing.pytestEnabled": true
+    }
+}
